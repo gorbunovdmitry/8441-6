@@ -146,7 +146,7 @@
 
   // ====== КОНФИГ (строки с BUILD: заменяет build.py) ======
   var CONFIG = {"title": "Оплата после заправки", "text": "Сначала заливаете, потом платите ровно за залитые литры. Заранее ничего не списываем и не замораживаем", "bullets": [["shield", "Не нужно угадывать сумму заранее"], ["stopwatch", "Деньги спишутся сразу после заправки"]], "option": {"name": "Оплата после заправки", "change": "Деньги спишутся после заправки, ровно за залитое"}, "exp": "8441", "num": 6, "mode": "fd"}; // BUILD:CONFIG
-  var WEBHOOK_URL = "PASTE_APPS_SCRIPT_EXEC_URL"; // BUILD:WEBHOOK
+  var WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwVv8VaT5PVBxzLkhcpaGdsoF4FOBIj2YsSPcHTnfa51KncUKVsAty9gItzctL2XCg/exec"; // BUILD:WEBHOOK
 
   var EXP = CONFIG.exp, VAR = CONFIG.num, MODE = CONFIG.mode;  // 'fd' — фейк-дор, 'svy' — опрос
   var TAG = MODE === 'svy' ? 'svy' : ('var' + VAR);
